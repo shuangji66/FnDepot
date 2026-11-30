@@ -4278,6 +4278,22 @@
               "size": 23865642
             }
           }
+        },
+        "0.65.0": {
+          "changelog": "更新上游版本",
+          "updated_at": "2026-11-30T03:04:55Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.11.30/Navidrome-0.65.0-x86.fpk",
+              "sha256": "177f4561878ff7e89376d99de7d34909cd536e707cadc143c07d5362eaab6344",
+              "size": 27115013
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.11.30/Navidrome-0.65.0-arm.fpk",
+              "sha256": "bd4a80653d1acfa61599504a1074b676b668e5989bd8baa093a8f73af1039416",
+              "size": 25460244
+            }
+          }
         }
       }
     },
