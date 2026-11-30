@@ -6522,6 +6522,22 @@
               "size": 53712078
             }
           }
+        },
+        "1.37.5": {
+          "changelog": "更新上游版本",
+          "updated_at": "2026-11-30T04:38:19Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.11.30/Vaultwarden-1.37.5-x86.fpk",
+              "sha256": "a7b27e131333740396898dd937565dedfa7e99df233dae0324d91395b803ffae",
+              "size": 65192176
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.11.30/Vaultwarden-1.37.5-arm.fpk",
+              "sha256": "58b8b6b1bfb989ac222f917bd9db275a8f9e5de7818f2a6c58f42c4a3dcc99a6",
+              "size": 65250955
+            }
+          }
         }
       }
     },
