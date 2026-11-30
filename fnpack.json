@@ -1477,6 +1477,17 @@
               "size": 233689
             }
           }
+        },
+        "2.7.1": {
+          "changelog": "更新上游版本",
+          "updated_at": "2026-11-30T04:50:37Z",
+          "packages": {
+            "all": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.11.30/easytier-2.7.1-all.fpk",
+              "sha256": "8370293fad8a6b4b1479e880813b4a8e9742bc295e8be43a8624dd1045bd5203",
+              "size": 233666
+            }
+          }
         }
       }
     },
