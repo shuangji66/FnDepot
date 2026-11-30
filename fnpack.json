@@ -1175,6 +1175,17 @@
               "size": 228966
             }
           }
+        },
+        "0.10.1": {
+          "changelog": "更新上游版本",
+          "updated_at": "2026-11-30T04:50:04Z",
+          "packages": {
+            "all": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.11.30/cloudsaver-0.10.1-all.fpk",
+              "sha256": "de75fa399906af4fc481d5b65f99ae88cf34b7bd02feef6ecf0b66d9650b4da2",
+              "size": 228970
+            }
+          }
         }
       }
     },
