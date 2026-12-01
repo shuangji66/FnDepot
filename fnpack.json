@@ -886,6 +886,22 @@
               "size": 4095822
             }
           }
+        },
+        "0.15.0": {
+          "changelog": "新增极简模式；新增厂商mcp服务；改进对话消息渲染；改进表格预览",
+          "updated_at": "2026-12-01T11:51:40Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.1/ClaudeCode-0.15.0-x86.fpk",
+              "sha256": "464c05fc73d39720a354390bf6e536b26a15ba9ac4cac1a1c256214a227b1796",
+              "size": 4511912
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.1/ClaudeCode-0.15.0-arm.fpk",
+              "sha256": "516d65fd2ade499a15b546ad2a51b8b4176594c9a926016820c041bb44e416be",
+              "size": 4139512
+            }
+          }
         }
       }
     },
