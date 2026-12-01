@@ -918,6 +918,22 @@
               "size": 4139512
             }
           }
+        },
+        "0.15.1": {
+          "changelog": "改进ws重连机制；改进部分交互体验",
+          "updated_at": "2026-12-01T17:30:55Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.1/ClaudeCode-0.15.1-x86.fpk",
+              "sha256": "a68ea8f23c541bda3830d9703b7b6de4d6895990519006c93b9b986fe13387aa",
+              "size": 4511650
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.1/ClaudeCode-0.15.1-arm.fpk",
+              "sha256": "ac43cb8e434c0416e0ada4e18fb85bcc40afde4b9e63d41e18d557a135ac67dc",
+              "size": 4139736
+            }
+          }
         }
       }
     },
