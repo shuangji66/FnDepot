@@ -966,6 +966,22 @@
               "size": 4139736
             }
           }
+        },
+        "0.16.0": {
+          "changelog": "改进对话中命令块颜色和支持高亮；改进PPT演示文档预览效果；添加部分快捷键；修复子代理渲染错误；前端性能优化；改进交互体验；启用开发者签名打包",
+          "updated_at": "2026-12-02T20:05:16Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.2/ClaudeCode-0.16.0-x86.fpk",
+              "sha256": "bef4443108434d946b67202f2f728271c1842231a325ad8bb5d5991cf7e8abf3",
+              "size": 4927145
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.2/ClaudeCode-0.16.0-arm.fpk",
+              "sha256": "134e2623411f0beb34a3cc0734c9c112567b3173ea65e7a5def001c11cfb7802",
+              "size": 4555639
+            }
+          }
         }
       }
     },
