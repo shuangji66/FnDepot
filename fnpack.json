@@ -2278,6 +2278,22 @@
               "size": 4246545
             }
           }
+        },
+        "1.2.2": {
+          "changelog": "支持导入飞牛开发者证书，支持签名/无签名打包",
+          "updated_at": "2026-12-02T16:09:17Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.2/fpkstudio-1.2.2-x86.fpk",
+              "sha256": "0da0a34cb85ff93d46736194d28a6e3baa921518f99d48d914574dc41ca29b05",
+              "size": 4603672
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.2/fpkstudio-1.2.2-arm.fpk",
+              "sha256": "4c709a06819ef9189cb82c773bd576ce084869910e084a251ecb3dc3ed2aeadc",
+              "size": 4266104
+            }
+          }
         }
       }
     },
