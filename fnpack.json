@@ -95,6 +95,22 @@
               "size": 12023750
             }
           }
+        },
+        "1.0.1": {
+          "changelog": "更新上游正式版，启用飞牛开发者签名",
+          "updated_at": "2026-12-02T14:30:19Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.2/AdGuard-1.0.1-x86.fpk",
+              "sha256": "362c5a4a9932cf1b5894f5cfea1199c374c9b9bc2cdd5a90e50de6a5d35d5777",
+              "size": 13184249
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.2/AdGuard-1.0.1-arm.fpk",
+              "sha256": "f24fb2ae202685ddfcc3def2296295171412c0d5a1a8e311a7085e0d33d837e9",
+              "size": 12038079
+            }
+          }
         }
       }
     },
