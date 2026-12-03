@@ -982,6 +982,22 @@
               "size": 4555639
             }
           }
+        },
+        "0.17.0": {
+          "changelog": "新增沙箱模式，托管部署沙箱环境，新增配套权限模式；修复模型切换和上下文窗口故障；改进审批渲染和历史记录管理；新增审批等待提示；优化前后端代码；改进交互体验",
+          "updated_at": "2026-12-03T22:51:31Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.3/ClaudeCode-0.17.0-x86.fpk",
+              "sha256": "859cbea6708a29b33f8960001940e709635780f102d1b477ff4ca59f553594cc",
+              "size": 4962373
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.3/ClaudeCode-0.17.0-arm.fpk",
+              "sha256": "6f1144aa1083901992a8ac8ac015e2956d9f71107eec9a9b728b2e666c5c37b6",
+              "size": 4589468
+            }
+          }
         }
       }
     },
