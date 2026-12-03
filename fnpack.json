@@ -1932,6 +1932,22 @@
               "size": 177332779
             }
           }
+        },
+        "0.8.36": {
+          "changelog": "更新上游版本和内置nodejs，启用开发者签名打包",
+          "updated_at": "2026-12-03T05:30:48Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.3/Ekko-0.8.36-x86.fpk",
+              "sha256": "43fd43c81b3a983a031b4d98b5db7ce97890ddfcdeb46e2730909e40382cbd84",
+              "size": 179104154
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.3/Ekko-0.8.36-arm.fpk",
+              "sha256": "d0d582fe941ab187efdfbf5b625ce4dab275b349569d2d1ea5f03995a19068ca",
+              "size": 177542872
+            }
+          }
         }
       }
     },
