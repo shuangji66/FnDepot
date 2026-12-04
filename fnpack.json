@@ -4198,6 +4198,22 @@
               "size": 28459731
             }
           }
+        },
+        "0.9.1-1": {
+          "changelog": "改进停止函数和向导说明",
+          "updated_at": "2026-12-04T07:25:43Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.4/mi-paiai-0.9.1-1-x86.fpk",
+              "sha256": "19149660e77cd4c7e8081cbcd661fb1652d7524463eac27d5dc7de06156111a4",
+              "size": 29389733
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.4/mi-paiai-0.9.1-1-arm.fpk",
+              "sha256": "148e32026c162dbafdcbd271186feb4be44bdfeb26c9c6f79f0d9088fdf35c63",
+              "size": 28458540
+            }
+          }
         }
       }
     },
