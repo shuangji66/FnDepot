@@ -1014,6 +1014,22 @@
               "size": 4589468
             }
           }
+        },
+        "0.18.0": {
+          "changelog": "重写对话分支功能；改进多处交互体验",
+          "updated_at": "2026-12-04T13:14:27Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.4/ClaudeCode-0.18.0-x86.fpk",
+              "sha256": "834f4da678c3db0df9c49807c3273cdf251c58c2c72dde1578c8f75ebb6bf900",
+              "size": 4975270
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.4/ClaudeCode-0.18.0-arm.fpk",
+              "sha256": "e2c098a44ac14f693d1e01b415d32830aa3ab72e2eb2b9f3ae67aec12f916231",
+              "size": 4600628
+            }
+          }
         }
       }
     },
