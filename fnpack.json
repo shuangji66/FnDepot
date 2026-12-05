@@ -7562,6 +7562,22 @@
               "size": 13169593
             }
           }
+        },
+        "0.5.128": {
+          "changelog": "更新上游版本",
+          "updated_at": "2026-12-05T17:14:57Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.5/9router-0.5.128-x86.fpk",
+              "sha256": "654880c2456776b29c987f8c1d57bd5161b006276a9593bec11947a77dcb47a7",
+              "size": 13047891
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.5/9router-0.5.128-arm.fpk",
+              "sha256": "419d5758ec07749c3e3e08408d5577df1c01e098c1b0c95d358d2337e06855b4",
+              "size": 13188135
+            }
+          }
         }
       }
     }
