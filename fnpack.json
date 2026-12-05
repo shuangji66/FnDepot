@@ -7580,18 +7580,18 @@
           }
         },
         "0.5.128": {
-          "changelog": "更新上游版本",
-          "updated_at": "2026-12-05T17:14:57Z",
+          "changelog": "更新上游版本；添加阿里云镜像源，缩短初始化时间",
+          "updated_at": "2026-12-05T17:45:02Z",
           "packages": {
             "x86": {
               "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.5/9router-0.5.128-x86.fpk",
-              "sha256": "654880c2456776b29c987f8c1d57bd5161b006276a9593bec11947a77dcb47a7",
-              "size": 13047891
+              "sha256": "eaf2cffef5947a29d10ac41827d394317d5fbd47a09f83b0e5a5f751dc47a9df",
+              "size": 12986410
             },
             "arm": {
               "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.5/9router-0.5.128-arm.fpk",
-              "sha256": "419d5758ec07749c3e3e08408d5577df1c01e098c1b0c95d358d2337e06855b4",
-              "size": 13188135
+              "sha256": "5a9b5f5bb51170d0236c98777ece2028f6514477c2f41783b45f414a63edcedf",
+              "size": 13188134
             }
           }
         }
