@@ -1046,6 +1046,22 @@
               "size": 4600628
             }
           }
+        },
+        "0.19.0": {
+          "changelog": "1.新增对话标题自动生成功能；2.重写新建对话和cli进程逻辑；3.改进指令菜单，保留必要指令；4.改进MCP设置，升级Playwright，需重新安装；5.添加claude进程npm镜像源加速；6.改进对话框草稿机制；7.隐藏plan权限模式；8.改进goal长期目标对话渲染，需搭配支持的模型；9.改进任务清单面板；10.修复后台子代理状态异常；11.改进转录摘要缓存机制，解决冷启动首屏等待时间长；12.新增对话末汇总编辑文件；13.大量交互体验和界面优化",
+          "updated_at": "2026-12-06T16:01:09Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.6/ClaudeCode-0.19.0-x86.fpk",
+              "sha256": "1cbe5b71f88c4a3415111f7f30bf1bde43b7d4d4a895a8bb2d3a02e4cac260b0",
+              "size": 5049990
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.6/ClaudeCode-0.19.0-arm.fpk",
+              "sha256": "83fefab1021e3876a2918f3947f8617eb1fcc97bc1f5e95a86611136f32d356b",
+              "size": 4666822
+            }
+          }
         }
       }
     },
