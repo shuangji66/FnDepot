@@ -6373,6 +6373,22 @@
               "size": 13295153
             }
           }
+        },
+        "2.2.0": {
+          "changelog": "更新上游版本",
+          "updated_at": "2026-12-08T13:40:45Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.8/Syncthing-2.2.0-x86.fpk",
+              "sha256": "bef4f8dcda2837382d1198c0012076a555b8229121eec0c1daa9544ce44cb2b7",
+              "size": 14709080
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.8/Syncthing-2.2.0-arm.fpk",
+              "sha256": "bbb0b4afc481bde1bf263e0eb38d8472e6d6970ac1bccb76505cbc6dfc98afb3",
+              "size": 13591066
+            }
+          }
         }
       }
     },
