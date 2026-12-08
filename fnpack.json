@@ -6722,6 +6722,22 @@
               "size": 8536327
             }
           }
+        },
+        "4.1.5": {
+          "changelog": "更新上游版本",
+          "updated_at": "2026-12-08T14:12:59Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.8/Transmission-4.1.5-x86.fpk",
+              "sha256": "1aa4b18340f8520d5b340ab3fd92c5c517e02859976ddceeabcad3ac998f4bc5",
+              "size": 9034603
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.8/Transmission-4.1.5-arm.fpk",
+              "sha256": "2f33d862f7905d0e14e48302e488dd92ce10546d89359f701e0fc268b455da70",
+              "size": 8590720
+            }
+          }
         }
       }
     },
