@@ -3951,6 +3951,17 @@
               "size": 117396557
             }
           }
+        },
+        "1.30.3": {
+          "changelog": "更新上游版本",
+          "updated_at": "2026-12-08T13:41:42Z",
+          "packages": {
+            "all": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.8/Komga-1.30.3-all.fpk",
+              "sha256": "720b7114b0341072a027b5af1eec286646301ae76551323d017e5b534ddff10f",
+              "size": 117443019
+            }
+          }
         }
       }
     },
