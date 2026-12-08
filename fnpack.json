@@ -1110,6 +1110,22 @@
               "size": 4666822
             }
           }
+        },
+        "0.20.0": {
+          "changelog": "1.添加上下文注入渲染；2.统一对话字号设置；3.改进插件页布局；4.修复用量统计未去重；5.添加引用对话功能；6.优化对话缓存加载机制；7.修复轨迹显示故障；8.改进git历史显示；9.新增交付文件mcp能力，改进mcp工具步骤显示；10.mcp新增内置office，支持编辑和查看；11.新增nodejs、python3运行时托管；12.改进右边栏office文档预览功能；13.支持上游API错误信息渲染",
+          "updated_at": "2026-12-08T18:15:27Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.8/ClaudeCode-0.20.0-x86.fpk",
+              "sha256": "90c4c95fd51fc5de1977264338c21ec58e39b6199e78e83aedf2f4367384d0f4",
+              "size": 5786441
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.8/ClaudeCode-0.20.0-arm.fpk",
+              "sha256": "c0c9cb59681e75617b0ca9f23e24d33152a36bf64372eacc64404d82541c965e",
+              "size": 5384690
+            }
+          }
         }
       }
     },
