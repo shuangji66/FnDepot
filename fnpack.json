@@ -519,6 +519,22 @@
               "size": 29080394
             }
           }
+        },
+        "3.6.6": {
+          "changelog": "更新上游版本",
+          "updated_at": "2026-12-09T07:53:19Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.9/Agent2API-3.6.6-x86.fpk",
+              "sha256": "79f027725db81be8bc6fafc38f1421193bff7ac2ede2d27346968683b9db967f",
+              "size": 30654676
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.9/Agent2API-3.6.6-arm.fpk",
+              "sha256": "8ae377d95334e6d483842498a35707fbeb1f76b30a516724650399b697c4faa5",
+              "size": 29170746
+            }
+          }
         }
       }
     },
