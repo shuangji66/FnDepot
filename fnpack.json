@@ -1534,6 +1534,22 @@
               "size": 129376844
             }
           }
+        },
+        "4.149.1": {
+          "changelog": "更新上游版本",
+          "updated_at": "2026-12-09T08:51:35Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.9/code-server-4.149.1-x86.fpk",
+              "sha256": "d3b4e3b10bb40aad1c99680292b4c3b043155de5675d86419942969e2885c534",
+              "size": 153303507
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.9/code-server-4.149.1-arm.fpk",
+              "sha256": "9a04e3c38d6701ed53db3d9a8be48c516ec91a2eae14dba65c367f6bb75949fe",
+              "size": 151372999
+            }
+          }
         }
       }
     },
