@@ -4997,6 +4997,22 @@
               "size": 30274035
             }
           }
+        },
+        "22.24.0": {
+          "changelog": "更新上游版本",
+          "updated_at": "2026-12-09T16:40:36Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.9/nodejs_v22-22.24.0-x86.fpk",
+              "sha256": "c40300c619a28153427e94b75cc3c8e1e9811435b1da1c25590b462cc39150e9",
+              "size": 31244479
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.9/nodejs_v22-22.24.0-arm.fpk",
+              "sha256": "47b986b1cda2d7dda9ba3fda3aca89297291fb60c6ede744b5183efa13bfe72f",
+              "size": 30362489
+            }
+          }
         }
       }
     },
