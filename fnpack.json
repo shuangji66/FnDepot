@@ -1174,6 +1174,22 @@
               "size": 5466838
             }
           }
+        },
+        "1.0.1": {
+          "changelog": "25天近20万行代码，基本达到正式发布条件：完成全面审查，新增右边栏浏览器，修复子代理和插话遗留渲染问题，修复运行时安装故障，优化交互体验",
+          "updated_at": "2026-12-10T05:03:17Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.10/ClaudeCode-1.0.1-x86.fpk",
+              "sha256": "9859ab578c42b680553130db8ab169622bf5a8414348c7fbc8db3dcf79e71db2",
+              "size": 5878614
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.10/ClaudeCode-1.0.1-arm.fpk",
+              "sha256": "9868b338e834c14c59004b7a8e504ca439c46a02af85cf45b96ed83241c53fbd",
+              "size": 5472243
+            }
+          }
         }
       }
     },
