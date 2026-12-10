@@ -6150,6 +6150,22 @@
               "size": 30320456
             }
           }
+        },
+        "5.3.1-1": {
+          "changelog": "更新上游版本",
+          "updated_at": "2026-12-10T09:07:09Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.10/qBittorrent-Enhanced-5.3.1-1-x86.fpk",
+              "sha256": "21efdc5b0b03e1a9f29de2e540b04b4d58d0bc5cdfc7041c5fa7e993da790071",
+              "size": 30479916
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.10/qBittorrent-Enhanced-5.3.1-1-arm.fpk",
+              "sha256": "c7e5a27605fae700a6e3e216a98b18a3f94ab64af48709ea9d7cf4e156a1d2df",
+              "size": 30362598
+            }
+          }
         }
       }
     },
