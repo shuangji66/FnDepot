@@ -6478,6 +6478,22 @@
               "size": 74017085
             }
           }
+        },
+        "3.9.0": {
+          "changelog": "更新上游版本",
+          "updated_at": "2026-12-10T04:39:30Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.10/Siyuan-3.9.0-x86.fpk",
+              "sha256": "35e6d26019f5b830be77972a8dc931cad12ae5683f82b23d6f78c3a05eedbb31",
+              "size": 82805299
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.10/Siyuan-3.9.0-arm.fpk",
+              "sha256": "85327849eb8aef09a52b35b7c1c4361f60db49664aa30aeb5ba84f9316967137",
+              "size": 78301490
+            }
+          }
         }
       }
     },
