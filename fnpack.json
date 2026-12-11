@@ -6920,6 +6920,22 @@
               "size": 4984259
             }
           }
+        },
+        "2.5.2": {
+          "changelog": "更新上游版本",
+          "updated_at": "2026-12-11T03:25:26Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.11/Tomato-2.5.2-x86.fpk",
+              "sha256": "57908b311addcc06c7a55fb4b914cef1d8c18e1352658c704e8fd781958f9291",
+              "size": 5084300
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.11/Tomato-2.5.2-arm.fpk",
+              "sha256": "fd5a43d58282b753000514ad26351a584202efcd76c5c459c1134eae5fb0e3c9",
+              "size": 5001509
+            }
+          }
         }
       }
     },
