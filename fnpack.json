@@ -1238,6 +1238,22 @@
               "size": 5478927
             }
           }
+        },
+        "1.0.3": {
+          "changelog": "1.改进引用文本和输入框；2.改进对话断线重连和多设备同步；3.改进移动端缩放提升触屏体验；4.改进iOS、Android端兼容性；5.改进右边栏功能；6.移除钉钉全系连接器；7.内置搜索添加免费搜索引擎；8.优化多处交互体验，修复已知问题",
+          "updated_at": "2026-12-11T20:58:41Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.11/ClaudeCode-1.0.3-x86.fpk",
+              "sha256": "dc4aaf6918ce3cea6c0525c6706a8e32798598c310845c612cf8a2d581dcc450",
+              "size": 6059521
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.11/ClaudeCode-1.0.3-arm.fpk",
+              "sha256": "a4094cb5028d864ac548009c3962fc04b3e8f4fcbe838c41711c5bfbe563c4a9",
+              "size": 5649894
+            }
+          }
         }
       }
     },
