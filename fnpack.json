@@ -5763,6 +5763,22 @@
               "size": 86352809
             }
           }
+        },
+        "2026.12.12": {
+          "changelog": "更新测试版本",
+          "updated_at": "2026-12-12T14:24:53Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.12/Openlist-beta-2026.12.12-x86.fpk",
+              "sha256": "a0200a9395d0c5634411fced33fd8cf47aaa3a50fc047d55cf102533d9a11906",
+              "size": 91619925
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.12/Openlist-beta-2026.12.12-arm.fpk",
+              "sha256": "577c98921310e54a9da3134a25cc0c41a451a701d48d8bd4840aa00ac49ad8e4",
+              "size": 86704918
+            }
+          }
         }
       }
     },
