@@ -3091,6 +3091,22 @@
               "size": 4481807
             }
           }
+        },
+        "1.10.1": {
+          "changelog": "dsh环境变量注入镜像源；改进交互体验",
+          "updated_at": "2026-12-12T11:02:52Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.12/Harness-1.10.1-x86.fpk",
+              "sha256": "9564373794a97a3938338281d663dd4d739bcdbbf3ca624cbe339ca2fb93493e",
+              "size": 4850913
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.12/Harness-1.10.1-arm.fpk",
+              "sha256": "724467efae095f3925ed66fd2ecf1e7e5d3e58f7b232217d607a8fe21437c70a",
+              "size": 4497039
+            }
+          }
         }
       }
     },
