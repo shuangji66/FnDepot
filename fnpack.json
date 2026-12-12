@@ -3363,6 +3363,22 @@
               "size": 472249481
             }
           }
+        },
+        "0.8.42": {
+          "changelog": "更新上游版本",
+          "updated_at": "2026-12-12T06:44:29Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.12/Hermes-0.8.42-x86.fpk",
+              "sha256": "274d07ae369e71e7f5aaced72e26ad59e60816a31eb88a23268d3835dd684c81",
+              "size": 487791730
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.12/Hermes-0.8.42-arm.fpk",
+              "sha256": "7b558ad2c35e475962d3f86f73a0afa82db25244253699b3c4d1a4eab5c9a314",
+              "size": 477833109
+            }
+          }
         }
       }
     },
