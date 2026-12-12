@@ -6922,6 +6922,22 @@
               "size": 12370704
             }
           }
+        },
+        "1.1.4": {
+          "changelog": "修复巨量消息导致ws连接失败；修复标签页顺序随机排列",
+          "updated_at": "2026-12-12T12:34:25Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.12/Terminal-1.1.4-x86.fpk",
+              "sha256": "32920a2dd4ea9c3d22d2a3527d10604420ab86349622fb855778ba658cd45e2d",
+              "size": 12675194
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.12/Terminal-1.1.4-arm.fpk",
+              "sha256": "b1dd243577c098a0d9ed724f2f7ef0b19ea046ff7c060d0f3f8869f00ed79d83",
+              "size": 12381208
+            }
+          }
         }
       }
     },
