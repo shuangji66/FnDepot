@@ -1270,6 +1270,22 @@
               "size": 5649894
             }
           }
+        },
+        "1.1.0": {
+          "changelog": "1.重写文件上传逻辑，添加附件管理页；2.新增token用量统计页；3.新增对话保留期设置，改进历史记录管理；4.新增BOT连接，支持QQ、飞书审批；5.添加Claude署名开关；6.改进交互体验，修复已知问题",
+          "updated_at": "2026-12-13T19:48:00Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.13/ClaudeCode-1.1.0-x86.fpk",
+              "sha256": "57f7523d944ab8b35af3de1711c5ce432ca16d7c7b97607a54bec4f44644d170",
+              "size": 6268975
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.13/ClaudeCode-1.1.0-arm.fpk",
+              "sha256": "96ff7a9bfcd08f4fe97b1e40ae89774acab07d7c259d4e6645984a38ed4c8b22",
+              "size": 5846071
+            }
+          }
         }
       }
     },
