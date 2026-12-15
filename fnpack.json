@@ -2428,6 +2428,22 @@
               "size": 178136307
             }
           }
+        },
+        "0.8.45": {
+          "changelog": "更新上游版本",
+          "updated_at": "2026-12-15T16:37:50Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.15/Ekko-0.8.45-x86.fpk",
+              "sha256": "9fe130edd3b97c6be22ca13506d360d0d72f4984fc0348c74db1f280fd1530eb",
+              "size": 179422632
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.15/Ekko-0.8.45-arm.fpk",
+              "sha256": "a238b45cbd622ee9b8eac0a9b7add7aaa0b020045f0dbf4ea47d47f299dec7e4",
+              "size": 178818310
+            }
+          }
         }
       }
     },
