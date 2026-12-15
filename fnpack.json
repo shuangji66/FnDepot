@@ -1302,6 +1302,22 @@
               "size": 5846071
             }
           }
+        },
+        "1.1.1": {
+          "changelog": "1.完善BOT能力，支持图片、附件，改进自动化任务，支持BOT定时任务；2.新增聊天模式，仅保留联网搜索能力；3.默认关闭anthropic通讯，改进多处交互体验，修复已知问题",
+          "updated_at": "2026-12-15T10:51:49Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.15/ClaudeCode-1.1.1-x86.fpk",
+              "sha256": "a19f5302d8b0b3fd8ad3ec08c9f69e994820d2c527803f8cffbddab9cb491f71",
+              "size": 6334108
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.15/ClaudeCode-1.1.1-arm.fpk",
+              "sha256": "c50eb6d41e404896bd63f772451f3d76aaf3df64b30ec9325189853bbc306d1d",
+              "size": 5903900
+            }
+          }
         }
       }
     },
