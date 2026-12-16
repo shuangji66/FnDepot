@@ -1366,6 +1366,22 @@
               "size": 5903900
             }
           }
+        },
+        "1.1.2": {
+          "changelog": "1.新增电宝、微信bot接入，支持扫码绑定bot；2.附件上传改走http通道，去除格式和大小限制，bot附件上传添加设置；3.改进交付卡片，改进文件预览和下载；4.飞牛桌面访问新增标签页打开按钮；5.修复独立web网关访问无法添加授权目录；6.改进部分交互体验",
+          "updated_at": "2026-12-16T17:01:36Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.16/ClaudeCode-1.1.2-x86.fpk",
+              "sha256": "fc84da18de378f6b9e904e56b859ee866f6a6987340573670b165178f771cd75",
+              "size": 6443434
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.16/ClaudeCode-1.1.2-arm.fpk",
+              "sha256": "8dccf5dabf33591deee793035155922236f8cbe7a7ea1171b2ee0a50c826d74f",
+              "size": 6007358
+            }
+          }
         }
       }
     },
