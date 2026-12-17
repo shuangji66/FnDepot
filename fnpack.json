@@ -1398,6 +1398,22 @@
               "size": 6007358
             }
           }
+        },
+        "1.1.3": {
+          "changelog": "1.添加内置生图mcp，支持推送图片至bot；2.改进轮末编辑卡统计，改进部分交互体验",
+          "updated_at": "2026-12-17T10:30:34Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.17/ClaudeCode-1.1.3-x86.fpk",
+              "sha256": "04cc1b681bda19ee9538be6f864a815fa190644f5b13bd0a0e98bdcd5ebd5d4c",
+              "size": 6531346
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.17/ClaudeCode-1.1.3-arm.fpk",
+              "sha256": "265930e601ddd913ee2e7a12ffbf1ea13f362add2b9a1eedc096a65a9294b04a",
+              "size": 6083533
+            }
+          }
         }
       }
     },
