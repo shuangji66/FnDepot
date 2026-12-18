@@ -1430,6 +1430,22 @@
               "size": 6083533
             }
           }
+        },
+        "1.1.4": {
+          "changelog": "1.完成二次全面审查，修复已知问题，改进交互体验；2.全面改进bot功能",
+          "updated_at": "2026-12-18T13:02:36Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.18/ClaudeCode-1.1.4-x86.fpk",
+              "sha256": "8db9aeb38fa36d01ecdba1cd53d01bc4f4c55ff62878ee0625520cd2846838c9",
+              "size": 6795061
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.18/ClaudeCode-1.1.4-arm.fpk",
+              "sha256": "0009abee4dc16d19a7e0e414317faa205c4ce1a25567270fda468ba8d6e482d6",
+              "size": 6333951
+            }
+          }
         }
       }
     },
