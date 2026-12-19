@@ -6863,6 +6863,22 @@
               "size": 125081111
             }
           }
+        },
+        "1.1.0": {
+          "changelog": "更新上游版本；如果您的存储池使用不同的擦除设置宽度，请保留当前版本。",
+          "updated_at": "2026-12-19T04:34:31Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.19/rustfs-1.1.0-x86.fpk",
+              "sha256": "67af07036bd41dc38e8411185c63cff2a2adc57427976c9163f86a186fab551b",
+              "size": 239320969
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.19/rustfs-1.1.0-arm.fpk",
+              "sha256": "19929a68270c907974d52139807213a5476b383457db41f05ca9ea69deb86d6c",
+              "size": 237170686
+            }
+          }
         }
       }
     },
