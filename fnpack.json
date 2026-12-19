@@ -5683,6 +5683,22 @@
               "size": 33428862
             }
           }
+        },
+        "26.15.1": {
+          "changelog": "上游修复安全漏洞",
+          "updated_at": "2026-12-19T04:40:20Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.19/nodejs_v26-26.15.1-x86.fpk",
+              "sha256": "af3d56c08f91f8a0829cbb71c6ba91dd1f88d53441dc56a16150d5dc744ca18b",
+              "size": 35038086
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.19/nodejs_v26-26.15.1-arm.fpk",
+              "sha256": "03607743ecd052f712ccf829b828df9fbf1bfd2aedc580865b14107067c1dd9c",
+              "size": 33606469
+            }
+          }
         }
       }
     },
