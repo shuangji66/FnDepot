@@ -5129,6 +5129,22 @@
               "size": 18777749
             }
           }
+        },
+        "1.4.6": {
+          "changelog": "更新上游版本",
+          "updated_at": "2026-12-19T11:57:50Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.19/MrRSS-1.4.6-x86.fpk",
+              "sha256": "5054deecd6fa1cf99512fcb44705cb1922fb1713f3bea4694f7e5cb7ec41d916",
+              "size": 19600831
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.19/MrRSS-1.4.6-arm.fpk",
+              "sha256": "6261ddaa9a301ea618a4ca37a96ca2f2b5247bff75dcee2713d8f67353600fbc",
+              "size": 18802965
+            }
+          }
         }
       }
     },
