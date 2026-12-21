@@ -1462,6 +1462,22 @@
               "size": 6333951
             }
           }
+        },
+        "1.1.5": {
+          "changelog": "1.修复同源校验机制阻碍fn connect访问；2.支持claude自动审批，需搭配支持safeguards的api或中转网关（如下一版本的agent2api）；3.右边栏文本预览支持引用文本；4.终端支持显示中文",
+          "updated_at": "2026-12-21T10:23:18Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.21/ClaudeCode-1.1.5-x86.fpk",
+              "sha256": "96ba3d0872a8cba90ab5a1505ff5088cea747fc4461e4fd85b22c2bdeca0a941",
+              "size": 6803620
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.21/ClaudeCode-1.1.5-arm.fpk",
+              "sha256": "64cbe45bf23ff1b60c05362b715ab38c3c3851246c0b4cef9f8341dbe8c00e44",
+              "size": 6340420
+            }
+          }
         }
       }
     },
