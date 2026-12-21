@@ -2348,6 +2348,22 @@
               "size": 38934897
             }
           }
+        },
+        "6.0.1": {
+          "changelog": "更新上游版本",
+          "updated_at": "2026-12-21T15:52:25Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.21/Ech0-6.0.1-x86.fpk",
+              "sha256": "db6fb3dbf70e80cd058b490e5a29b603af2b178a693ec427caa54aa88d586066",
+              "size": 41838917
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.21/Ech0-6.0.1-arm.fpk",
+              "sha256": "2eb3f847751c81c5d6839d0dbba746f5e86abfead88f71f1a3724eb830fb0842",
+              "size": 38938973
+            }
+          }
         }
       }
     },
