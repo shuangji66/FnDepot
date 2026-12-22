@@ -726,6 +726,22 @@
               "size": 6340420
             }
           }
+        },
+        "1.1.6": {
+          "changelog": "1.模型回答支持引用文档和平台链接点击；2.新增时间线功能，可适用于长程任务替代任务清单；3.内置增强mcp新增会话搜索和创建任务清单能力；4.升级托管node和playwright；5.改进交互体验",
+          "updated_at": "2026-12-22T15:32:12Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.22/ClaudeCode-1.1.6-x86.fpk",
+              "sha256": "8b967df9375c083aa0494ca3d61cba1f3d8ceb7c2b371434267376a1915d305b",
+              "size": 6985577
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.22/ClaudeCode-1.1.6-arm.fpk",
+              "sha256": "b50b8cb8817ae4406afb896e2781f315470d8d540da3677ccb4736626250515e",
+              "size": 6502888
+            }
+          }
         }
       }
     },
