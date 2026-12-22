@@ -6346,6 +6346,17 @@
               "size": 66637748
             }
           }
+        },
+        "9.7.2": {
+          "changelog": "更新上游版本",
+          "updated_at": "2026-12-22T11:54:20Z",
+          "packages": {
+            "all": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.22/PeerBanHelper-9.7.2-all.fpk",
+              "sha256": "77d911747b912d6b807c17bf0613ed41cdd9f65091809d2ab5857669a5364fa9",
+              "size": 66637726
+            }
+          }
         }
       }
     },
