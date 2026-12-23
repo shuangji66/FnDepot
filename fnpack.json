@@ -1964,6 +1964,22 @@
               "size": 179075361
             }
           }
+        },
+        "0.8.48-1": {
+          "changelog": "更新上游版本；修复新版全新部署时数据目录变更致pid文件路径错误",
+          "updated_at": "2026-12-23T15:30:35Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.23/Ekko-0.8.48-1-x86.fpk",
+              "sha256": "a33ae622758ebd0a3b357a69e1369686423be4ee3b3e66c51a8a159732bd9921",
+              "size": 179640601
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.23/Ekko-0.8.48-1-arm.fpk",
+              "sha256": "fc5feab195757e1615352f75b68226e1207f5dc469e690c200e362aad5dca8ce",
+              "size": 179055428
+            }
+          }
         }
       }
     },
