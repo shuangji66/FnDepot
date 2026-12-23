@@ -3075,6 +3075,22 @@
               "size": 485952389
             }
           }
+        },
+        "0.8.48-1": {
+          "changelog": "更新上游版本；修复新版全新部署时数据目录变更致pid文件路径错误",
+          "updated_at": "2026-12-23T15:39:47Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.23/Hermes-0.8.48-1-x86.fpk",
+              "sha256": "2f9572cf9ed7cd7d6e92319dc9e348e60b20bea4f5526e279546b16040052a9e",
+              "size": 496131885
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.23/Hermes-0.8.48-1-arm.fpk",
+              "sha256": "5e37d021554c5acd667c946d2e1ecf3ed07549f3d2904d7783829c375f1ccdb6",
+              "size": 486620874
+            }
+          }
         }
       }
     },
