@@ -742,6 +742,22 @@
               "size": 6502888
             }
           }
+        },
+        "1.1.7": {
+          "changelog": "1.新增思考过程翻译功能；2.新增持久终端，为智能体提供以侧栏标签页打开的终端；3.改进工作区文件下载；4.改进交互体验",
+          "updated_at": "2026-12-23T15:55:38Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.23/ClaudeCode-1.1.7-x86.fpk",
+              "sha256": "d2f4321ccaae9a8a989cd45160fe6437f96a3364bfa5f1d2dd9e3b05459a82f2",
+              "size": 7103942
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.23/ClaudeCode-1.1.7-arm.fpk",
+              "sha256": "755114464f990f1bc8e079d5d30e188ba22cfa2cdf65abc8d864b02eee5c4096",
+              "size": 6610984
+            }
+          }
         }
       }
     },
