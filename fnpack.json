@@ -865,6 +865,22 @@
               "size": 39713653
             }
           }
+        },
+        "1.2.5": {
+          "changelog": "更新上游版本",
+          "updated_at": "2026-12-23T08:42:50Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.23/CloudDrive-1.2.5-x86.fpk",
+              "sha256": "fedba2adc75482fa4fa86e1959779965031eaab8091629ac7ad318a45b77b8a5",
+              "size": 53818768
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.23/CloudDrive-1.2.5-arm.fpk",
+              "sha256": "74fb112ba60ef6f29fc15850afd43043851acaf2f57b36d2c501692d147b45b5",
+              "size": 50298144
+            }
+          }
         }
       }
     },
