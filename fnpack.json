@@ -1413,6 +1413,22 @@
               "size": 15548108
             }
           }
+        },
+        "2.7.2": {
+          "changelog": "更新主线版本",
+          "updated_at": "2026-12-24T08:53:35Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.24/EasyTier-2.7.2-x86.fpk",
+              "sha256": "566543b445db769565df91772266a0110a12e8ed7c39d234b00de10279ba3a1b",
+              "size": 19705790
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.24/EasyTier-2.7.2-arm.fpk",
+              "sha256": "1f049b55e570cf4efdad9e19548e2ef1a8c7cf8236a7b6388e2014c720fa285d",
+              "size": 16163033
+            }
+          }
         }
       }
     },
