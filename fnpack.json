@@ -327,6 +327,22 @@
               "size": 29215319
             }
           }
+        },
+        "3.7.5": {
+          "changelog": "更新上游版本；已支持Claude Code 自动审批，可在设置>网关进行配置",
+          "updated_at": "2026-12-24T04:49:36Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.24/Agent2API-3.7.5-x86.fpk",
+              "sha256": "76522d5fd2b804c5d9388d346568a1dc719897421e2e527cac18090e59e85eaf",
+              "size": 31107812
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.24/Agent2API-3.7.5-arm.fpk",
+              "sha256": "abf6d5479b59e8b50336aa8af829e365d671a2307b784122046a6d4f31ede1cd",
+              "size": 29506800
+            }
+          }
         }
       }
     },
