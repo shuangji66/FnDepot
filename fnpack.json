@@ -2519,6 +2519,22 @@
               "size": 66572490
             }
           }
+        },
+        "1.27.5": {
+          "changelog": "更新上游版本",
+          "updated_at": "2026-12-24T08:49:01Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.24/golang-1.27.5-x86.fpk",
+              "sha256": "c4ec7192b90aad6f6986a4bc2e1fbdfe60f76ac2d5d136867aff9425ec768a12",
+              "size": 70205708
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.24/golang-1.27.5-arm.fpk",
+              "sha256": "69eb1159683d920747151f0b8f29636719604ca67b59cf77ee20e36ef6ef29c6",
+              "size": 66661208
+            }
+          }
         }
       }
     },
