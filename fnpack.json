@@ -6896,6 +6896,22 @@
               "size": 12381208
             }
           }
+        },
+        "1.1.5": {
+          "changelog": "修复部分设备未存在“/home/用户名”目录致无法以登录用户进入终端；改进交互体验",
+          "updated_at": "2026-12-25T07:31:20Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.25/Terminal-1.1.5-x86.fpk",
+              "sha256": "4d9eba562ebe761c5c286cec9f670778091cd9576eb1c9914dec3ebc7d0763ab",
+              "size": 12676806
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.25/Terminal-1.1.5-arm.fpk",
+              "sha256": "495f7ff527d131d8bc442d9014c0cd09bd6b33768db3c10134934c84b457d0ed",
+              "size": 12388984
+            }
+          }
         }
       }
     },
