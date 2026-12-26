@@ -790,6 +790,22 @@
               "size": 6610984
             }
           }
+        },
+        "1.2.0": {
+          "changelog": "1.统一管理运行时，新增在线更新和自定义安装注册运行环境；2.新增右边栏设置页；3.新增github/gitlab cli工具，完善Pull requests评审能力；4. 新增重启续跑和语音朗读功能；5.完成三次全面审查；6.改进部分交互体验",
+          "updated_at": "2026-12-26T14:27:40Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.26/ClaudeCode-1.2.0-x86.fpk",
+              "sha256": "7d4a8b96165843e432ab78d50c8ecff28e8e7b2226b9a87734cbae4b1e59d427",
+              "size": 7540897
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.26/ClaudeCode-1.2.0-arm.fpk",
+              "sha256": "1b8b1048359f6f1a0f1498d34b450a44be819d701411d1d877068b1956442d36",
+              "size": 7020164
+            }
+          }
         }
       }
     },
