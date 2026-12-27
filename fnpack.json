@@ -822,6 +822,22 @@
               "size": 7020164
             }
           }
+        },
+        "1.2.1": {
+          "changelog": "1.修复多个奇奇怪怪bug；2.微信、钉钉、飞书官方mcp连接器改cli方案",
+          "updated_at": "2026-12-27T19:42:46Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.27/ClaudeCode-1.2.1-x86.fpk",
+              "sha256": "02c6e57e3ca7b48f447a3d49b5238dbdafc1ca09b07c4613f0329432988d3981",
+              "size": 7640203
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.27/ClaudeCode-1.2.1-arm.fpk",
+              "sha256": "2d8d2486428ec20c24dff5e70f82c54c762a1340159df9519dbc2d743f67d6ab",
+              "size": 7113218
+            }
+          }
         }
       }
     },
