@@ -4449,6 +4449,22 @@
               "size": 28458540
             }
           }
+        },
+        "0.10.0": {
+          "changelog": "更新上游版本；新版支持优雅停止",
+          "updated_at": "2026-12-27T08:16:54Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.27/mi-paiai-0.10.0-x86.fpk",
+              "sha256": "a8cabb854615cd554ce8b67ef95353ce25e0fe145ee3d26adc77d15e5d0c9a83",
+              "size": 29648735
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.27/mi-paiai-0.10.0-arm.fpk",
+              "sha256": "e3754698c22bbaf2d86326e95cd00522b4458442ca98cb5cd255f89d32c55713",
+              "size": 28742828
+            }
+          }
         }
       }
     },
