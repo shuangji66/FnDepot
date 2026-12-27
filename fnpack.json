@@ -7714,6 +7714,22 @@
               "size": 7331736
             }
           }
+        },
+        "26.12.27": {
+          "changelog": "更新上游版本；官方已限制反代，继续使用有封号风险",
+          "updated_at": "2026-12-27T06:04:03Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.27/wb2api-26.12.27-x86.fpk",
+              "sha256": "815359fe34fe281c6fef916879114e01e69c3c1c78c06f898d9ea04702394e12",
+              "size": 7989625
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.27/wb2api-26.12.27-arm.fpk",
+              "sha256": "2fee8d29029a1bb27cf8e47198b3031f0b31d2d6d9396eb2d75ae48211e0f3b9",
+              "size": 7346209
+            }
+          }
         }
       }
     },
