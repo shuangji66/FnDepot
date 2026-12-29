@@ -2963,6 +2963,22 @@
               "size": 4497039
             }
           }
+        },
+        "1.11.0": {
+          "changelog": "1.新增内置运行时托管，自定义安装并注册运行时；2.新增mcp管理，内置浏览器mcp；3.再次全面审查，改进交互体验；4.已移除飞牛app中标签页打开入口，飞牛app已修复第二入口token过期问题，更新飞牛app并清除缓存即可正常使用dsh图标入口；5.dsh更新至0.4.0后对话格式升至V3，无法回退至老版本；6.更新0.4.0以上并登录DeepSeek账号或添加DeepSeek API用户需注意在dsh配置辅助模型，避免意外扣费",
+          "updated_at": "2026-12-29T15:17:15Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.29/Harness-1.11.0-x86.fpk",
+              "sha256": "d1abf0c04b5b18c307dab7ce71352ec8d18ece281d398c5b8792a17a9d99c049",
+              "size": 5323898
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.29/Harness-1.11.0-arm.fpk",
+              "sha256": "03fa478f82d60bfe18bbf53cc2238319ccf6375c9dd189da79f74e00591ad176",
+              "size": 4921136
+            }
+          }
         }
       }
     },
