@@ -5535,6 +5535,22 @@
               "size": 32067675
             }
           }
+        },
+        "2.40.0": {
+          "changelog": "更新上游版本",
+          "updated_at": "2026-12-29T02:53:27Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.29/Ntfy-2.40.0-x86.fpk",
+              "sha256": "2e494f3da266391e0156555136606e8fcca4f2e8a96c5d9909c142bbf3c489c9",
+              "size": 33535130
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.29/Ntfy-2.40.0-arm.fpk",
+              "sha256": "0b51a6395dc6580fc758022838a17aa163d4a4f38151aa5ff2b18b0857cecb56",
+              "size": 32077414
+            }
+          }
         }
       }
     },
