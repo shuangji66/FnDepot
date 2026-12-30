@@ -8018,6 +8018,22 @@
               "size": 7384424
             }
           }
+        },
+        "26.12.30": {
+          "changelog": "更新上游版本",
+          "updated_at": "2026-12-30T15:36:18Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.30/wb2api-26.12.30-x86.fpk",
+              "sha256": "614e6d80b48d985b8f7ac715eedb39c0984665ff2d0d79a0ba6e7f377bbfd596",
+              "size": 8148974
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.30/wb2api-26.12.30-arm.fpk",
+              "sha256": "dd479cc23aa462ab00158e6f48b6c7a4f6fed7bd446414184762fd9f954ba6bf",
+              "size": 7494661
+            }
+          }
         }
       }
     },
