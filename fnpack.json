@@ -423,6 +423,22 @@
               "size": 30509349
             }
           }
+        },
+        "4.0.0": {
+          "changelog": "改用控制台部署",
+          "updated_at": "2026-12-30T11:24:44Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.30/Agent2API-4.0.0-x86.fpk",
+              "sha256": "4c81403a4b1947be2712d457b652ed096b8400633af124fbf34c965412d6bd60",
+              "size": 4019091
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.30/Agent2API-4.0.0-arm.fpk",
+              "sha256": "463b3222f427467f34e9b1e2dc0e1d8bb5a705e98449609629b3a5bad17bb91e",
+              "size": 3696444
+            }
+          }
         }
       }
     },
