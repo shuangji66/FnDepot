@@ -7681,6 +7681,22 @@
               "size": 33112012
             }
           }
+        },
+        "2.5.14": {
+          "changelog": "更新上游版本",
+          "updated_at": "2026-12-30T16:44:21Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.30/uptime-kuma-2.5.14-x86.fpk",
+              "sha256": "6078a70bffe4ef724fa34408086dd27fb6b05de67ce71051be92105fb2352bab",
+              "size": 33132229
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.30/uptime-kuma-2.5.14-arm.fpk",
+              "sha256": "4236b2aced3c5ab261a41e5bf33d55d96abb0eb6fe1d85afaae7e53a485a856a",
+              "size": 33219022
+            }
+          }
         }
       }
     },
