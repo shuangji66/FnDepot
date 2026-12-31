@@ -8130,6 +8130,22 @@
               "size": 7494661
             }
           }
+        },
+        "26.12.31": {
+          "changelog": "更新上游版本，解决无可用CN号时联网搜索不可用；国内账号风控加强，缺少X-Device-Token设备令牌随时掉登录，国际账号暂时正常",
+          "updated_at": "2026-12-31T18:30:59Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.31/wb2api-26.12.31-x86.fpk",
+              "sha256": "2b202e611186585525dfd43eb78d1875495b9356378c040d67321dcb2d5616b9",
+              "size": 8039656
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.31/wb2api-26.12.31-arm.fpk",
+              "sha256": "0e05364dcd13e2e2403b710f9d7d199b77ba4a69a09d986ebcf07b10a16824e5",
+              "size": 7394311
+            }
+          }
         }
       }
     },
