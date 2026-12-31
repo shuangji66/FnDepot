@@ -902,6 +902,22 @@
               "size": 7113218
             }
           }
+        },
+        "1.2.2": {
+          "changelog": "1.修复一些奇怪bug",
+          "updated_at": "2026-12-31T17:47:52Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.31/ClaudeCode-1.2.2-x86.fpk",
+              "sha256": "3d7aa770d6ae7361edbf0478150e2faea16453ff83e857ad3acd83e1f7d54fbb",
+              "size": 7673644
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2026.12.31/ClaudeCode-1.2.2-arm.fpk",
+              "sha256": "8ecd4926cba476b90f8d024bbf932b5d3cc1b4c83615a43c2ec4933f62fb99b0",
+              "size": 7142510
+            }
+          }
         }
       }
     },
