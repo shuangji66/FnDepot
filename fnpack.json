@@ -7602,6 +7602,22 @@
               "size": 32810489
             }
           }
+        },
+        "27.1.1": {
+          "changelog": "定时自动构建",
+          "updated_at": "2027-01-01T04:45:37Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2027.1.1/Tvheadend-27.1.1-x86.fpk",
+              "sha256": "fca862c915792ed95758cbc7ab7fa5546fd319a7b2b0cb527245d9d81175225b",
+              "size": 32673605
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2027.1.1/Tvheadend-27.1.1-arm.fpk",
+              "sha256": "042b96dc810ba598ce15b7d7d1a00ca289a849e4cbe9450e95d0a58489858465",
+              "size": 31764076
+            }
+          }
         }
       }
     },
