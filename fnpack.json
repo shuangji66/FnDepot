@@ -1561,6 +1561,22 @@
               "size": 4841932
             }
           }
+        },
+        "7.0.10": {
+          "changelog": "更新上游版本",
+          "updated_at": "2027-01-02T08:58:07Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2027.1.2/DDNS-GO-7.0.10-x86.fpk",
+              "sha256": "027b3ab20ddad3d24830ecc21f0185fdeb363b84345f5fad9457724e79166c1a",
+              "size": 5282485
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2027.1.2/DDNS-GO-7.0.10-arm.fpk",
+              "sha256": "d84ee543e420703136dc219d03ce3b8f97ad90eecdf6845ca0ea2077f365fac1",
+              "size": 4842841
+            }
+          }
         }
       }
     },
