@@ -3155,6 +3155,22 @@
               "size": 4971066
             }
           }
+        },
+        "1.11.4": {
+          "changelog": "node下载跟随镜像加速",
+          "updated_at": "2027-01-02T03:37:00Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2027.1.2/Harness-1.11.4-x86.fpk",
+              "sha256": "726c1c9faea3b5ee1dbbebfecc8c07891739feacf35bd2808f561fbb4467fa15",
+              "size": 5374463
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2027.1.2/Harness-1.11.4-arm.fpk",
+              "sha256": "df116a457a7d1b956a55f08e74d648947fd060a352e75821a41a60fd29d3ca3c",
+              "size": 4969407
+            }
+          }
         }
       }
     },
