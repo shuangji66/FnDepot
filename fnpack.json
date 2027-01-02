@@ -918,6 +918,22 @@
               "size": 7142510
             }
           }
+        },
+        "1.2.3": {
+          "changelog": "1.新增webhook；2.git新增议题和讨论；3.修复若干屎山bug，引入新bug，改进交互体验",
+          "updated_at": "2027-01-02T09:29:07Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2027.1.2/ClaudeCode-1.2.3-x86.fpk",
+              "sha256": "350793285dbde7d3f2b48479ae2e35286538aba7fb5c0ab3f040ab8c7e39fd44",
+              "size": 7796497
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2027.1.2/ClaudeCode-1.2.3-arm.fpk",
+              "sha256": "f30c7a75253ae1477b30f632e49ceb14ae3b61e9c5b8913b629bf19efa5fee9c",
+              "size": 7258121
+            }
+          }
         }
       }
     },
