@@ -4769,6 +4769,22 @@
               "size": 28742828
             }
           }
+        },
+        "0.10.1": {
+          "changelog": "更新上游版本",
+          "updated_at": "2027-01-02T09:02:06Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2027.1.2/mi-paiai-0.10.1-x86.fpk",
+              "sha256": "1e9b78e50facf9659faa9d7bb5f0551651a69fc4db38399e0b78d54aa46c5e2e",
+              "size": 29651394
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2027.1.2/mi-paiai-0.10.1-arm.fpk",
+              "sha256": "1ceb86b01a21e6dfaf06883eb6c44831445b5a3f5638f41770786db9bfa1c74a",
+              "size": 28741840
+            }
+          }
         }
       }
     },
