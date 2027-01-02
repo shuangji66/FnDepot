@@ -6067,6 +6067,22 @@
               "size": 85633332
             }
           }
+        },
+        "2027.1.2": {
+          "changelog": "更新测试版本",
+          "updated_at": "2027-01-02T05:40:19Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2027.1.2/Openlist-beta-2027.1.2-x86.fpk",
+              "sha256": "f7dc2ed099e6e11a832a23ec01bcd29f15942d92479ea7aff957e35ea720c2b6",
+              "size": 90629941
+            },
+            "arm": {
+              "download_url": "https://github.com/shuangji66/Fndepot/releases/download/2027.1.2/Openlist-beta-2027.1.2-arm.fpk",
+              "sha256": "627f8899b1414dff0d7aa37c7627f0a8a22a5cb09957e63d238c2db9197f5f17",
+              "size": 85659948
+            }
+          }
         }
       }
     },
